@@ -1,3 +1,7 @@
+> **Moved.** This app is now Workers Studio and lives in the `studio/` folder of
+> [claude-flash-bridge](https://github.com/Kaan88/claude-flash-bridge/tree/main/studio), together with the bridge it sets up.
+> This repository is archived; its history was merged there.
+
 # OpenCode Config Studio
 
 A desktop editor for OpenCode's `~/.config/opencode/opencode.json`, shared by the CLI and OpenCode Desktop.
